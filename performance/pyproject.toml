@@ -13,7 +13,7 @@ dependencies = [
     "xgboost==3.2.0; sys_platform == 'darwin'", # xgboost-cpu has no macOS arm64 wheel
     "faiss-cpu==1.8.0",
     # huggingface-hub, tokenizers and safetensors follow transformers (uv.lock).
-    "transformers==5.22.2",
+    "transformers==5.25.0",
     "sentence-transformers==5.6.0",
     # Pulled in by sentence-transformers; pinned so the Linux CPU-only source
     # below applies.
